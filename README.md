@@ -1,15 +1,17 @@
-# PodCut · 播客剪辑内测
+# PodCut · 用文稿剪播客
 
-像改文稿一样剪播客。先听原声，再听剪后，满意了再保存。
+[**直接下载 Mac 版**](https://github.com/Panghugo/podcut-beta/releases/download/v0.42.0-beta.1/PodCut-0.42.dmg)　·　[**下载交互指南**](https://github.com/Panghugo/podcut-beta/releases/download/v0.42.0-beta.1/PodCut-0.42-Guide.html)　·　[在线阅读图解说明](GUIDE.md)
 
-**[下载安装包和离线指南](https://github.com/Panghugo/podcut-beta/releases/tag/v0.42.0-beta.1)**　·　[在线阅读图解指南](GUIDE.md)
+PodCut 0.42 内测版，适用于 Apple 芯片 Mac，macOS 14 或更新版本。无需注册 GitHub。下载 HTML 后，用 Mac 浏览器打开，就能对听剪前和剪后、选择单轨或多轨教程、勾选每一步。
 
-适用于 Apple 芯片 Mac，macOS 14 或更新系统。仅供受邀体验，请勿转载。此仓库仅用来分发内测包和说明。
+## 第一次试用
 
-1. 在发行页的 **Assets** 中下载以 .dmg 结尾的文件。GitHub 自动生成的两个 Source code 压缩包只是本仓库的资料快照，无法安装。
-2. 软件尚未通过 Apple 公证，首次启动可能被拦截。请阅读安装说明。不能启动时请停止，把提示文字回复给邀请人。
-3. 点「试剪 49 秒示例」，体验试听、另存和导出。随后用一份已获许可的短录音副本手动剪一次。本机转写组件首次下载约 1.34 GB。示例和基本剪辑无需 AI 账号。
+1. 把 DMG 里的 PodCut 拖进「应用程序」。这版尚未通过 Apple 公证，系统可能阻止启动。请先核对来源，遇到警告按 [安装说明](GUIDE.md) 处理，勿关闭系统保护。
+2. 点「试剪 49 秒示例」，试听后另存一份，导出 MP3。这一步无需下载模型或登录助手。
+3. 拿一段已获许可的短录音副本试剪。首次安装本机转写组件约需下载 1.34 GB。AI 助手可选。
 
-## 反馈
+## 关于此仓库
 
-请在原聊天里告诉邀请人，你在哪一步犹豫、最后是否成功导出、下期还愿不愿意用。也可打开安装盘中的「反馈.html」，自行复制文字发回。请勿在仓库里上传录音、文稿、日志、私人截图或密钥。
+[发行页](https://github.com/Panghugo/podcut-beta/releases/tag/v0.42.0-beta.1) 提供安装包、离线指南和 SHA-256 校验文件。此处只存放发行资料和界面截图。GitHub 自动生成的 Source code 压缩包是文档快照。PodCut 应用未以开源许可发布。第三方组件按各自许可使用。
+
+收到试用邀请的朋友可以把反馈文字发回原聊天。请勿在此提交录音、文稿、账号、密钥或私人截图。

@@ -2,7 +2,7 @@
 
 用文稿剪播客。第一次用，先跟着示例剪掉一次重说。然后换成自己的录音，自己决定剪哪一句。
 
-**[打开内测下载页](https://github.com/Panghugo/podcut-beta/releases/tag/v0.42.0-beta.1)** · Apple 芯片 Mac · macOS 14 或以上 · 仅供受邀体验
+**[打开内测下载页](https://github.com/Panghugo/podcut-beta/releases/tag/v0.42.0-beta.1)** · Apple 芯片 Mac · macOS 14 或以上 · 公开下载 · 无需注册
 
 | 你想做什么 | 从哪里开始 | 需要什么 |
 |---|---|---|
@@ -14,7 +14,7 @@
 
 ## 01　下载与安装
 
-1. 在浏览器里登录收到邀请的 GitHub 账号，接受仓库邀请。打开上面的下载页。如果显示 **404**，先检查登录账号和邀请状态，再向邀请人确认权限。
+1. 在 Mac 上点 [直接下载 PodCut 0.42](https://github.com/Panghugo/podcut-beta/releases/download/v0.42.0-beta.1/PodCut-0.42.dmg)。无需 GitHub 账号。也可以先下载 [单文件交互指南](https://github.com/Panghugo/podcut-beta/releases/download/v0.42.0-beta.1/PodCut-0.42-Guide.html)，保存后用 Safari 或 Chrome 打开。
 2. 展开 **Assets**，点击 **PodCut-0.42.dmg**，约 126 MiB。网页自动附带的 Source code 压缩包只含分发资料，安装时用不到。需要随时离线查阅，可另下 **PodCut-0.42-Guide.html**，保存后用浏览器打开。
 3. 双击 DMG，把 **PodCut 0.42** 拖入「应用程序」。等复制结束，从「应用程序」打开。想稍后填写反馈，可以先把安装盘中的「反馈.html」复制到桌面，再推出安装盘。
 4. 在苹果菜单的「关于本机」核对芯片和系统。此包支持 M 系列 Mac，暂不提供 Intel、Windows 或手机版。
@@ -191,7 +191,7 @@ shasum -a 256 ~/Downloads/PodCut-0.42.dmg
 
 | 现象 | 先检查 |
 |---|---|
-| GitHub 链接打开是 404 | 确认已用被邀请的账号登录并接受邀请。私有仓库链接无法直接转给另一位朋友使用。 |
+| GitHub 链接打开是 404 | 用浏览器打开 [发行页](https://github.com/Panghugo/podcut-beta/releases/tag/v0.42.0-beta.1)，在 Assets 选择 DMG，或询问发给你链接的人。 |
 | 下载后只有一堆文档 | 返回发行页，展开 Assets，下载 .dmg。不要点绿色 Code 按钮。 |
 | 安装后无法打开 | 核对芯片、系统和第 01 节的安全说明。记录系统提示，联系邀请人。 |
 | 组件下载慢或失败 | 检查可用空间、网络，以及下载域名是否可达。先试内置示例。只有已经拿到兼容离线包时才选「导入离线包」。 |
